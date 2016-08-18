@@ -7,6 +7,16 @@ A: This could be explained by any of the following:
 - They joined while the plugin was not/un-loaded
 - Their skill rating got bumped by the elobump cvar (disabled by default)
 - qlstats.net returned a weird error (check the minqlx.log for error traceback)
+  
+   If none of the above applies, please check if you have the latest version:
+    
+    `!v_mybalance`
+    
+ If it says outdated, update the plugin and see if the problem still persists:
+    
+    `!update mybalance `     (command only available for versions v0.54.3+)
+    
+ If none of this applied to your situation, feel free to write me an email or contact me on IRC.
 
 
 ##### Q: How do I 'remove' the upper glicko limit?
